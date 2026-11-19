@@ -5,7 +5,7 @@
 |Arcane Venom|Deals more damage to endermen, endermites, the ender dragon, shulkers, and wardens|5|Melee weapons|
 |Berserking|Increases attack speed|3|Melee weapons|
 |Bounciness|Makes you bouncier and decreases fall damage and air friction|7|Leggings|
-|Ender Visitor|Places temporary end portals that break after 10 seconds instead of fire; craftable with a book, 4 purpur blocks, and 4 eyes of ender|1|Flint and steel|
+|Ender Visitor|Places temporary end portals that break after 10 seconds instead of fire; craftable with a book, 4 popped chorus fruit, and 4 eyes of ender|1|Flint and steel|
 |Executioner|Instantly kills wandering traders and trader llamas|1|Melee weapons|
 |Illager's Bane|Deals more damage to pillagers, evokers, vindicators, and illusioners|5|Melee weapons|
 |Nature's Blessing|Makes the item unbreakable|1|Wooden tools|
