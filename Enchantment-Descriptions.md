@@ -1,0 +1,17 @@
+### Enhanced currently contains the following enchantments:
+|Name|Description|Max Level|Applicable Gear|
+|-|-|-|-|
+|Affluence|Increases XP drops|3|All tools and weapons|
+|Arcane Venom|Deals more damage to ender mobs and wardens|5|Melee weapons|
+|Berserking|Increases attack speed|3|Melee weapons|
+|Bounciness|Makes you bouncier and decreases fall damage and air friction|7|Leggings|
+|Executioner|Instantly kills wandering traders and trader llamas|1|Melee weapons|
+|Illager's Bane|Deals more damage to illagers|5|Melee weapons|
+|Nature's Blessing|Makes the item unbreakable|1|Wooden tools|
+|Obsidian Walker|Nearby lava freezes into obsidian|2|Boots|
+|Restoration|Gear slowly restores durability while held or worn|3|All gear|
+|Volatility|Arrows explode upon impact|1|Bow|
+|Curse of Dullness|Deals less damage based on level|5|Melee weapons|
+|Curse of Financial Trouble|Item takes significantly more xp to repair|10|All gear|
+|Curse of Fragility|Item takes more damage|3|All gear|
+|Curse of Instability|You have a very small chance to explode when attacking|5|Melee weapons|
